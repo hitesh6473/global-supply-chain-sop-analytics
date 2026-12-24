@@ -1,0 +1,132 @@
+{
+  "name": "Executive Supply Chain 1080p",
+  "dataColors": [
+    "#94A3B8",
+    "#0F3D6E",
+    "#D97706",
+    "#2563EB",
+    "#0D9488",
+    "#DC2626",
+    "#475569",
+    "#7C3AED"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#0F3D6E",
+  "textClasses": {
+    "label": {
+      "fontSize": 13,
+      "fontFace": "Segoe UI",
+      "color": "#334155"
+    },
+    "callout": {
+      "fontSize": 40,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F172A"
+    },
+    "title": {
+      "fontSize": 17,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F172A"
+    },
+    "header": {
+      "fontSize": 14,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#0F172A"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 17
+          }
+        ],
+        "subTitle": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": { "solid": { "color": "#F4F6F9" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "pivotTable": {
+      "*": {
+        "stylePreset": [{ "name": "Minimal" }],
+        "grid": [{ "textSize": 13 }]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "stylePreset": [{ "name": "Minimal" }],
+        "grid": [{ "textSize": 13 }]
+      }
+    },
+    "lineClusteredColumnComboChart": {
+      "*": {
+        "categoryAxis": [{ "showAxisTitle": false, "fontSize": 12 }],
+        "valueAxis": [{ "fontSize": 12 }],
+        "legend": [{ "fontSize": 12 }],
+        "labels": [{ "fontSize": 12 }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [{ "showAxisTitle": false, "fontSize": 13 }],
+        "valueAxis": [{ "fontSize": 12 }],
+        "legend": [{ "fontSize": 12 }],
+        "labels": [{ "fontSize": 12 }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "items": [{ "textSize": 13 }],
+        "header": [{ "textSize": 13 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "shape": {
+      "*": {
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    }
+  }
+}
